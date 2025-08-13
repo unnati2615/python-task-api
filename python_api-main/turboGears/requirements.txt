@@ -1,0 +1,5 @@
+TurboGears2==2.4.3
+passlib
+python-dotenv
+pyjwt
+bcrypt

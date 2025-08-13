@@ -1,0 +1,4 @@
+morepath==0.19
+python-dotenv
+passlib[bcrypt]
+PyJWT
